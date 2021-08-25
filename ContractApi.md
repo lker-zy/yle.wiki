@@ -15,7 +15,9 @@
 
 # 合约接口
 ## token合约
-承载YL、YLS发行， eosio.token标准化合约接口
+承载YL、YLS发行
+
+接口调用： eosio.token标准化合约接口
 
 ## NFT合约
 资产列表通过get_table调用获取
