@@ -10,8 +10,9 @@
 | | 合约 | 账号 | 备注 |
 |----|----|----|----|
 |YL Token | eosio.token | eosio.token| 同质化资产合约(YL、YLS) |
-|YLE | yle.core | ylecore.code | 主控合约 |
 |Farm | Farm NFT | ylefarm.code | NFT资产合约(Farm, CryptoTree) |
+|YLE | yle.core | ylecore.code | 主控合约 |
+
 
 # 合约接口
 ## token合约
