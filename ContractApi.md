@@ -21,7 +21,7 @@
 接口调用： eosio.token标准化合约接口
 
 ## NFT合约
-资产列表通过get_table调用获取
+资产列表通过eos的table操作获取
 
 Account级别table: assets
 
@@ -29,3 +29,4 @@ Account级别table: assets
 ### createfarm(yle.core)
 | 参数名 | 类型 | 说明 |
 |----|----|----|
+| user | name | 账户名， 填写创建者自己的账号名（密钥匹配）, 类型name： 符合eos账户名规则的字符串：12以内[a-z.1-9] |
