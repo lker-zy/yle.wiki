@@ -26,14 +26,28 @@
 Account级别table: assets
 
 ## 农场主控合约
-### createfarm(yle.core)
+### 创建农田: createfarm
 | 参数名 | 类型 | 说明 |
 |----|----|----|
 | user | name | 账户名， 填写创建者自己的账号名（密钥匹配）  类型name： 符合eos账户名规则的字符串：12以内[a-z.1-9] |
 
-### setcryptotree(yle.core)
+### 更换耕种农田: switchfarm
+| 参数名 | 类型 | 说明 |
+|----|----|----|
+| user | name | |
+| farmid | string | 农田编号字符串形式,如 "10000" |
+
+### 关联加密树: setcryptotree
 | 参数名 | 类型 | 说明 |
 |----|----|----|
 | user | name | 账户名 |
 | farmid | string | 农田编号字符串形式,如 "10000" |
 | ctreeid | string | 加密树资产编号字符串 |
+
+### 取回资金: withdraw
+| 参数名 | 类型 | 说明 |
+|----|----|----|
+| user | name | 账户名 |
+| farmid | string | 农田编号字符串形式,如 "10000" |
+| quantity | asset | YL Token / USDT Token asset |
+| type | int | 地块类型: base(0), raw(1), wild(2) |
