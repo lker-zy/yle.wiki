@@ -29,4 +29,11 @@ Account级别table: assets
 ### createfarm(yle.core)
 | 参数名 | 类型 | 说明 |
 |----|----|----|
-| user | name | 账户名， 填写创建者自己的账号名（密钥匹配）, 类型name： 符合eos账户名规则的字符串：12以内[a-z.1-9] |
+| user | name | 账户名， 填写创建者自己的账号名（密钥匹配）  类型name： 符合eos账户名规则的字符串：12以内[a-z.1-9] |
+
+### setcryptotree(yle.core)
+| 参数名 | 类型 | 说明 |
+|----|----|----|
+| user | name | 账户名 |
+| farmid | string | 农田编号字符串形式,如 "10000" |
+| ctreeid | string | 加密树资产编号字符串 |
