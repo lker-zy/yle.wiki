@@ -23,7 +23,8 @@
 ## NFT合约
 资产列表通过eos的table操作获取
 
-Account级别table: assets
+Contract Account： ylecore.code
+Account级别table: userasset
 
 ## 农场主控合约
 ### 创建农田: createfarm
@@ -41,7 +42,7 @@ Account级别table: assets
 | 参数名 | 类型 | 说明 |
 |----|----|----|
 | user | name | 账户名 |
-| farmid | string | 农田编号字符串形式,如 "10000" |
+| farmid | string | 农田编号字符串形式,如 "10000" <br>  编号大于0 代表从钱包中选择的已有加密树 <br>  编号为0代表从YLE生态中栽种加密树 |
 | ctreeid | string | 加密树资产编号字符串 |
 
 ### 取回资金: withdraw
