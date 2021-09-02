@@ -49,6 +49,6 @@ Account级别table: userasset
 | 参数名 | 类型 | 说明 |
 |----|----|----|
 | user | name | 账户名 |
-| farmid | string | 农田编号字符串形式,如 "10000" |
+| farmid | string | 农田编号字符串形式,如 "YieldFarm#10000" |
 | quantity | asset | YL Token / USDT Token asset |
 | type | int | 地块类型: base(0), raw(1), wild(2) |
