@@ -26,6 +26,30 @@
 Contract Account： ylecore.code
 Account级别table: userasset
 
+
+
+## 主合约Table
+### stat
+| 类型 | 参数名 | 参数释义 |
+| --- | --- | --- |
+| uint64_t | born_time       | 合约启动时间 |
+| uint32_t | epoch           | 当前纪元 |
+| uint64_t | total_asset     | 农田数量 |
+| uint64_t | valid_asset     | 有效农田数量（已耕种做市） |
+| asset    | yl_token_issue  | 已发行YL Token 数量 |
+| asset    | yl_price        | YL Token 实时价格 |
+| asset    | yl_stable_price | 当前周期 YL Token 稳定加 |
+| asset    | usdt            | 总做市资金USDT |
+| asset    | yl_token        | 总做市资金 YL Token |
+| asset    | base_total      | 基本田做市资金 |
+| asset    | raw_total       | 原始田做市资金 |
+| asset    | wild_total      | 野田做市资金 |
+| uint64_t | sow_cycles      | 耕种周期数 |
+| uint64_t | sow_start       | 当前耕种周期开始时间 |
+| double   | apy             | 当前年化收益率 |
+
+
+
 ## 农场主控合约
 ### 创建农田: createfarm
 | 参数名 | 类型 | 说明 |
