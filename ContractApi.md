@@ -71,7 +71,7 @@ Account级别table: userasset
 | int64_t | crypt_assetid | 农田栽种的加密树NFT 资产id |
 | uint64_t | create_time | 创建时间 |
 | uint64_t | update_time | 更新时间 |
-| int | active | 农田是否已在基本田做市激活 |
+| bool | active | 农田是否已在基本田做市激活 |
 | uint64_t | ec_value | 肥力值 |
 | uint64_t | ec_ratio | 肥力加成 |
 | asset | raw_value | 原始田做市资金 |
