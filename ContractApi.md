@@ -13,12 +13,25 @@
 |Farm | Farm NFT | ylefarm.code | NFT资产合约(Farm, CryptoTree) |
 |YLE | yle.core | ylecore.code | 主控合约 |
 
+Token 账号：
+| 账号 | 账户用途 |
+| --- | --- |
+| yle.ratain | 蓄水池 |
+| yle.stable1 | 稳定基金池 |
+| yle.stable2 | 稳定奖金池 |
+| yle.liquid | 流动池 |
+| yle.dividend | 分发池 |
+
 
 # 合约接口
 ## token合约
 承载YL、YLS发行
 
+
 接口调用： eosio.token标准化合约接口
+
+获取总发行： get_currency_stats
+账户余额： get_currency_balance
 
 ## NFT合约
 资产列表通过eos的table操作获取
@@ -37,6 +50,7 @@ Account级别table: userasset
 | uint64_t | total_asset     | 农田数量 |
 | uint64_t | valid_asset     | 有效农田数量（已耕种做市） |
 | asset    | yl_token_issue  | 已发行YL Token 数量 |
+| asset    | yl_token_circulation | 流通中YL Token 数量 |
 | asset    | yl_price        | YL Token 实时价格 |
 | asset    | yl_stable_price | 当前周期 YL Token 稳定加 |
 | asset    | usdt            | 总做市资金USDT |
@@ -47,6 +61,7 @@ Account级别table: userasset
 | uint64_t | sow_cycles      | 耕种周期数 |
 | uint64_t | sow_start       | 当前耕种周期开始时间 |
 | double   | apy             | 当前年化收益率 |
+| double   | velocity        | 流速 |
 
 
 
