@@ -63,7 +63,21 @@ Account级别table: userasset
 | double   | apy             | 当前年化收益率 |
 | double   | velocity        | 流速 |
 
-
+### userasset（用户拥有的农田NFT资产）
+| 类型 | 参数名 | 释义 |
+| --- | --- | --- |
+| string | farmid | eg: YieldFarm#1 前缀字符串加全局递增的数字编号 |
+| uint64_t | assetid | 农田NFT资产对应的全局数字编号， farmid中#后的部分 |
+| int64_t | crypt_assetid | 农田栽种的加密树NFT 资产id |
+| uint64_t | create_time | 创建时间 |
+| uint64_t | update_time | 更新时间 |
+| int | active | 农田是否已在基本田做市激活 |
+| uint64_t | ec_value | 肥力值 |
+| uint64_t | ec_ratio | 肥力加成 |
+| asset | raw_value | 原始田做市资金 |
+| asset | base_value | 基本田做市资金 |
+| asset | wild_value | 野田做市资金 |
+| asset | compensation | 剩余赔付额度 |
 
 ## 农场主控合约
 ### 创建农田: createfarm
