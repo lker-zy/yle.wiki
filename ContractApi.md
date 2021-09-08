@@ -21,6 +21,7 @@ Token 账号：
 | yle.stable2 | 稳定奖金池 |
 | yle.liquid | 流动池 |
 | yle.dividend | 分发池 |
+| yls.acution | YLS 拍卖合约 |
 
 
 # 合约接口
