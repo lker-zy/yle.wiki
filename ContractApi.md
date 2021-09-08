@@ -16,7 +16,7 @@
 Token 账号：
 | 账号 | 账户用途 |
 | --- | --- |
-| yle.ratain | 蓄水池 |
+| yle.retain | 蓄水池 |
 | yle.stable1 | 稳定基金池 |
 | yle.stable2 | 稳定奖金池 |
 | yle.liquid | 流动池 |
