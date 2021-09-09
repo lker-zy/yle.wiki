@@ -81,6 +81,9 @@ Account级别table: userasset
 | asset | compensation | 剩余赔付额度 |
 | uint64_t | sow_start | 耕种时长计算的起点, 为0表示尚未开始耕种 |
 | uint64_t | profit_start | 收益时长计算起点， 为0表示未开始计算 |
+| bool |  has_inflight_transaction | 表示该农田有尚未完成的做市请求,  </br> startdeposit action触发该值变为true， 做市资金存入完成， 该值reset为false |
+| bool | wait_on_usdt |  表示USDT做市资金尚未存入 |
+| bool | wait_on_ylt | 做市YL资金尚未存入 |
 
 ## 农场主控合约
 ### 创建农田: createfarm
