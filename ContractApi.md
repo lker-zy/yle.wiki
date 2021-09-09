@@ -79,6 +79,8 @@ Account级别table: userasset
 | asset | base_value | 基本田做市资金 |
 | asset | wild_value | 野田做市资金 |
 | asset | compensation | 剩余赔付额度 |
+| uint64_t | sow_start | 耕种时长计算的起点, 为0表示尚未开始耕种 |
+| uint64_t | profit_start | 收益时长计算起点， 为0表示未开始计算 |
 
 ## 农场主控合约
 ### 创建农田: createfarm
