@@ -129,10 +129,10 @@ Account级别table: userasset
 
 ### SWAP
 swap 逻辑核心依赖transfer来触发， 通过memo区分不同操作
-| memo 示例 | 操作 | action | price |
-| --- | --- | --- | --- |
-| swap_usdt,100.0000 USDT | 转账YL，从流动池兑换USDT | swap_usdt | 100.0000 USDT |
-| swap_ylt,100.0000 YL    | 转账USDT, 从流动池兑换YL | swap_ylt | 100.0000 YL |
+| memo 示例 | 操作 | action | hash | price |
+| --- | --- | --- | --- | --- |
+| swap_usdt,0x111111111111,100.0000 USDT | 转账YL，从流动池兑换USDT | swap_usdt | 随机hash，用于计算无常滑点随机值 | 100.0000 USDT |
+| swap_ylt,0x2222222222222,100.0000 YL    | 转账USDT, 从流动池兑换YL | swap_ylt | 随机hash，用于计算无常滑点随机值 | 100.0000 YL |
 
 ### 农田、加密树交易
 农田、加密树交易通过transfer触发， 因为挂单用户需要支付手续费，购买成交用户需要支付报价及手续费
