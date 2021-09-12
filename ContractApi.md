@@ -129,13 +129,14 @@ Account级别table: userasset
 
 ### 农田、加密树交易
 农田、加密树交易通过transfer触发， 因为挂单用户需要支付手续费，购买成交用户需要支付报价及手续费
+
 通过transfer的memo参数区分四种不同动作：
 | memo 示例 | 操作 | action | asset_id | price |
 | --- | --- | --- | --- | --- |
 | put_farm_order,YieldFarm#1,100.0000 YL | 出售农田挂单 | put_farm_order | YieldFarm#1 | 100.0000 YL |
 | buy_farm,YieldFarm#1 | 购买农田 | buy_farm | YieldFarm#1 | 无 |
 | put_ctree_order,CryptoTree#1,100.0000 YL | 出售加密树挂单 | put_ctree_order | CryptoTree#1 | 100.0000 YL |
-| buy_ctree,CryptoTree#1 | 购买加密树 | buy_ctree | CryptoTree#1 | 100.0000 YL |
+| buy_ctree,CryptoTree#1 | 购买加密树 | buy_ctree | CryptoTree#1 | 无 |
 
 查询订单薄中的农田（挂单出售中）:
 
