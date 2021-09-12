@@ -75,15 +75,22 @@ Account级别table: userasset
 | bool | active | 农田是否已在基本田做市激活 |
 | uint64_t | ec_value | 肥力值 |
 | uint64_t | ec_ratio | 肥力加成 |
-| asset | raw_value | 原始田做市资金 |
-| asset | base_value | 基本田做市资金 |
-| asset | wild_value | 野田做市资金 |
+| asset | liquidity_usdt_raw | 原始田做市资金(USDT) |
+| asset | liquidity_usdt_base | 基本田做市资金(USDT) |
+| asset | liquidity_usdt_wild | 野田做市资金(USDT) |
+| asset | liquidity_ylt_raw | 原始田做市资金(YL) |
+| asset | liquidity_ylt_base | 基本田做市资金(YL) |
+| asset | liquidity_ylt_wild | 野田做市资金(YL) |
+| asset | lptoken_raw | 原始田流动性凭证 |
+| asset | lptoken_base | 基本田流动性凭证 |
+| asset | lptoken_wild | 野田流动性凭证 |
 | asset | compensation | 剩余赔付额度 |
 | uint64_t | sow_start | 耕种时长计算的起点, 为0表示尚未开始耕种 |
 | uint64_t | profit_start | 收益时长计算起点， 为0表示未开始计算 |
 | bool |  has_inflight_transaction | 表示该农田有尚未完成的做市请求,  </br> startdeposit action触发该值变为true， 做市资金存入完成， 该值reset为false |
 | bool | wait_on_usdt |  表示USDT做市资金尚未存入 |
 | bool | wait_on_ylt | 做市YL资金尚未存入 |
+| asset | inflight_usdt | 尚未完成的做市请求， 其对应做市USDT价值，用于计算需要存入多少YL做市资金 |
 
 ## 农场主控合约
 ### 创建农田: createfarm
@@ -117,5 +124,15 @@ Account级别table: userasset
 |----|----|----|
 | user | name | 账户名 |
 | farmid | string | 农田编号字符串形式,如 "YieldFarm#10000" |
-| quantity | asset | YL Token / USDT Token asset |
+| quantity | asset | YLULP - 流动性凭证Token 数量 |
 | type | int | 地块类型: base(0), raw(1), wild(2) |
+
+### 农田、加密树交易
+农田、加密树交易通过transfer触发， 因为挂单用户需要支付手续费，购买成交用户需要支付报价及手续费
+通过transfer的memo参数区分四种不同动作：
+| memo 示例 | 操作 | action | asset_id | price |
+| --- | --- | --- | --- | --- |
+| put_farm_order,YieldFarm#1,100.0000 YL | 出售农田挂单 | put_farm_order | YieldFarm#1 | 100.0000 YL |
+| buy_farm,YieldFarm#1 | 购买农田 | buy_farm | YieldFarm#1 | 无 |
+| put_ctree_order,CryptoTree#1,100.0000 YL | 出售加密树挂单 | put_ctree_order | CryptoTree#1 | 100.0000 YL |
+| buy_ctree,CryptoTree#1 | 购买加密树 | buy_ctree | CryptoTree#1 | 100.0000 YL |
