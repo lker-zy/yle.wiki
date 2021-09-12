@@ -136,3 +136,14 @@ Account级别table: userasset
 | buy_farm,YieldFarm#1 | 购买农田 | buy_farm | YieldFarm#1 | 无 |
 | put_ctree_order,CryptoTree#1,100.0000 YL | 出售加密树挂单 | put_ctree_order | CryptoTree#1 | 100.0000 YL |
 | buy_ctree,CryptoTree#1 | 购买加密树 | buy_ctree | CryptoTree#1 | 100.0000 YL |
+
+查询订单薄中的农田（挂单出售中）:
+农田订单薄： farmorders
+加密树订单薄： cptorders
+订单薄的scope均为农场主控合约账号，测试环境为: ylecore.code
+订单薄字段：
+| 字段名 | 解释 |
+| --- | --- |
+| assetid | 如 YieldFarm#1、 CryptoTree#1 |
+| price | 出售方挂单价 如 100.0000 YL |
+| timestamp | 挂单时间戳 |
