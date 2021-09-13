@@ -92,6 +92,13 @@ Account级别table: userasset
 | bool | wait_on_ylt | 做市YL资金尚未存入 |
 | asset | inflight_usdt | 尚未完成的做市请求， 其对应做市USDT价值，用于计算需要存入多少YL做市资金 |
 
+CryptoTree table:
+| int64_t| farmid | eg: YieldFarm#1 取#后面的数字部分，标识栽种的农田 |
+| string | treeid| eg： CryptoTree#111 |
+| uint64_t | assetid | CryptoTree#111中#后面的部分 |
+| uint64_t | create_time | 创建时间 |
+| uint64_t | update_time | 更新时间 |
+
 ## 农场主控合约
 ### 创建农田: createfarm
 | 参数名 | 类型 | 说明 |
