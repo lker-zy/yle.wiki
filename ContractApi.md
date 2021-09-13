@@ -93,6 +93,8 @@ Account级别table: userasset
 | asset | inflight_usdt | 尚未完成的做市请求， 其对应做市USDT价值，用于计算需要存入多少YL做市资金 |
 
 CryptoTree table:
+| type | 字段 | 备注 |
+| --- | --- | --- |
 | int64_t| farmid | eg: YieldFarm#1 取#后面的数字部分，标识栽种的农田 |
 | string | treeid| eg： CryptoTree#111 |
 | uint64_t | assetid | CryptoTree#111中#后面的部分 |
