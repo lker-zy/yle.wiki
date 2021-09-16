@@ -113,7 +113,7 @@ CryptoTree table:
 | user | name | |
 | farmid | string | 农田编号字符串形式,如 "10000" |
 
-### 关联加密树: setcryptotree
+### 关联加密树: setcrypttree
 | 参数名 | 类型 | 说明 |
 |----|----|----|
 | user | name | 账户名 |
