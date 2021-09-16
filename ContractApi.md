@@ -168,3 +168,15 @@ swap 逻辑核心依赖transfer来触发， 通过memo区分不同操作
 | assetid | 如 YieldFarm#1、 CryptoTree#1 |
 | price | 出售方挂单价 如 100.0000 YL |
 | timestamp | 挂单时间戳 |
+
+### 取消订单： delfarmorder
+| 参数名 | 类型 | 说明 |
+|----|----|----|
+| user | name | 账户名 |
+| farmid | string | 农田编号字符串形式,如 "YieldFarm#10000" |
+
+### 取消订单： delcptorder
+| 参数名 | 类型 | 说明 |
+|----|----|----|
+| user | name | 账户名 |
+| cptid | string | 加密树编号字符串形式,如 "CtyptoTree#10000" |
