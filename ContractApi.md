@@ -203,9 +203,16 @@ swap 逻辑核心依赖transfer来触发， 通过memo区分不同操作
 | asset | offer_quantity | 竞拍数量 YLS |
 | uint64_t | offer_time | 报价时间 |
 
-### 参与竞拍：
+### 参与竞拍
 参与当前周期的竞拍， 通过transfer USDT 到yle.acution合约账号触发，通过memo参数指定报价相关参数
 
 memo格式： acution,quantity,price ， 举例： acution,100,100
 
 代表： 参与报价， 竞拍100YLS，出价100USDT每个YLS Token， 此时transfer的USDT 的quantity参数应为10000.0000 USDT
+
+### 竞拍列表
+获取每一期的报价列表， 通过读取offer表
+
+不同期的offer表，通过9个虚拟用户来区分，也就是get table的scope参数，使用9个虚拟用户的账户名
+
+例如： 第1期的所有报价表， 通过读取scope为 acution.1 的offer表得到
