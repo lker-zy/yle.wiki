@@ -180,3 +180,25 @@ swap 逻辑核心依赖transfer来触发， 通过memo区分不同操作
 |----|----|----|
 | user | name | 账户名 |
 | cptid | string | 加密树编号字符串形式,如 "CtyptoTree#10000" |
+
+## YLS竞拍合约
+### Table： acution (描述每一期竞拍）
+| 类型 | 参数名 | 释义 |
+| --- | --- | --- |
+| int | periods | 竞拍期数 |
+| asset | quantity | 竞拍YLS Token数量 |
+| asset | starting_price | 起拍价 |
+| asset | bid_amount | 报价总数（总资金数，非人数） |
+| asset | low | 最低报价 |
+| asset | high | 最高报价 |
+| uint32_t | bid_cnt | 报价次数(人次) |
+| uint64_t | start_time | 该期启动时间 |
+| uint64_t | limit_time | 该期竞拍最大时长 |
+
+### Table: offer （定义每一个报价）
+| 类型 | 参数名 | 释义 |
+| --- | --- | --- |
+| name | bidder | 报价用户 |
+| asset | offer_usdt | 竞拍报价 |
+| asset | offer_quantity | 竞拍数量 YLS |
+| uint64_t | offer_time | 报价时间 |
