@@ -234,6 +234,7 @@ memo格式： acution,quantity,price ， 举例： acution,100,100
 
 ### 常规奖金计算
 计算公式： 该用户当前周期闪兑交易额（U价值） * 当前周期常规奖金池余额 / （上一个周期总兑换YL数量 * 3）
-用户交易额: bonus.amount
-上一个周期总兑换YL数量: stat.swap_amount_this
-当前周期常规奖金池余额: stat.regular_bonus
+
+- 用户交易额: bonus.amount
+- 上一个周期总兑换YL数量: stat.swap_amount_this
+- 当前周期常规奖金池余额: stat.regular_bonus
