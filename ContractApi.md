@@ -238,3 +238,5 @@ memo格式： acution,quantity,price ， 举例： acution,100,100
 - 用户交易额: bonus.amount
 - 上一个周期总兑换YL数量: stat.swap_amount_this
 - 当前周期常规奖金池余额: stat.regular_bonus
+
+* 前端使用时需要兼容上一个周期兑换YL数量为0的情形
