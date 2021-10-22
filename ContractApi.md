@@ -63,6 +63,9 @@ Account级别table: userasset
 | uint64_t | sow_start       | 当前耕种周期开始时间 |
 | double   | apy             | 当前年化收益率 |
 | double   | velocity        | 流速 |
+| asset    | swap_amount     | 当前周期兑换交易额度， 动态增长 |
+| asset    | swap_amount_this | 当前结算周期（即上一个交易周期）的兑换交易额 |
+| asset    | swap_amount_last | 上一个结算周期 |
 
 ### userasset（用户拥有的农田NFT资产）
 | 类型 | 参数名 | 释义 |
@@ -216,3 +219,15 @@ memo格式： acution,quantity,price ， 举例： acution,100,100
 不同期的offer表，通过9个虚拟用户来区分，也就是get table的scope参数，使用9个虚拟用户的账户名
 
 例如： 第1期的所有报价表， 通过读取scope为 acution.1 的offer表得到
+
+
+## 稳定池奖金
+### Table bonus：scope为用户账号， 记录每个用户的奖金相关数据（交易额、奖金结算等）
+| 类型 | 参数名 | 释义 |
+| --- | --- | --- |
+| name | user | user |
+| asset | amount | 当前周期交易数量 |
+| int64_t | count_no | 当前所处周期标识 |
+| int64_t | settle_no | 上一个结算周期的标识 |
+| int64_t | settled_no | 上一个完成奖金提取的周期标识 |
+| asset | bonus| 可提取的奖金数额(已结算完成，非当前周期预估奖金) |
