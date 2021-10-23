@@ -64,8 +64,7 @@ Account级别table: userasset
 | double   | apy             | 当前年化收益率 |
 | double   | velocity        | 流速 |
 | asset    | swap_amount     | 当前周期兑换交易额度， 动态增长 |
-| asset    | swap_amount_this | 当前结算周期（即上一个交易周期）的兑换交易额 |
-| asset    | swap_amount_last | 上一个结算周期 |
+| asset    | swap_amount_last | 当前结算周期（即上一个交易周期）的兑换交易额 |
 
 ### userasset（用户拥有的农田NFT资产）
 | 类型 | 参数名 | 释义 |
