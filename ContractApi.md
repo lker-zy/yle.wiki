@@ -255,3 +255,6 @@ memo格式： acution,quantity,price ， 举例： acution,100,100
 - 当前周期常规奖金池余额: 通过get balance接口获取
 
 * 前端使用时需要兼容上一个周期兑换YL数量为0的情形
+
+### settlebonus(name user) 结算该用户本周期常规奖金（如果有随机奖金， 一并结算）
+### sharebonus(name user): 结算该用户本周期共享奖金
