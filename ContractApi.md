@@ -184,6 +184,15 @@ swap 逻辑核心依赖transfer来触发， 通过memo区分不同操作
 | cptid | string | 加密树编号字符串形式,如 "CtyptoTree#10000" |
 
 ## YLS竞拍合约
+
+### Table： info (描述竞拍合约总体情况）
+| 类型 | 参数名 | 释义 |
+| --- | --- | --- |
+| int | period | 当前竞拍期数 ｜
+| int | periods | 竞拍总期数（初始化确定） |
+| asset | quantity_base | 每期新增竞拍YLS Token数量（初始化确定） |
+| asset | total_supply | 竞拍总token数量（初始化时确定） |
+
 ### Table： acution (描述每一期竞拍）
 | 类型 | 参数名 | 释义 |
 | --- | --- | --- |
@@ -196,6 +205,9 @@ swap 逻辑核心依赖transfer来触发， 通过memo区分不同操作
 | uint32_t | bid_cnt | 报价次数(人次) |
 | uint64_t | start_time | 该期启动时间 |
 | uint64_t | limit_time | 该期竞拍最大时长 |
+
+* info表只有一条记录， acution随着竞拍期数增加，会对应增加记录条数，每期一条记录，通过periods来识别（acution.periods是期数编号）
+* 获取当前竞拍详情时，先通过stat.period 读取当前竞拍期数编号，然后从acution表中读取对应acution.periods == info.period的记录，得到比如报价数量、最低最高价等数据
 
 ### Table: offer （定义每一个报价）
 | 类型 | 参数名 | 释义 |
