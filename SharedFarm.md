@@ -11,7 +11,7 @@ create_yield_farm,base64(attr_json),batch_count
 # attr table
 | 属性名称 | 属性描述 |
 | --- | --- |
-| logo | logo |
+| logo | logo URL |
 | name | 农场名称 |
 | desc | 农场介绍 |
 | yield_no | 农场编号 |
