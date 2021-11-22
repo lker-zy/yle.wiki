@@ -8,7 +8,7 @@
 transfer memo:
 create_yield_farm,base64(attr_json),batch_count
 
-attr table
+# attr table
 | 属性名称 | 属性描述 |
 | --- | --- |
 | logo | logo |
