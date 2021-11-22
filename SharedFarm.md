@@ -12,7 +12,7 @@
 | uint64_t | capacity | 农场容量 |
 
 # Contract API
-## 
+## 共享农场
 ### 创建共享农场
 
 创建共享农场需要支付120YL费用，故采用transfer + 特定memo方式进行支付即创建
