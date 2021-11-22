@@ -20,6 +20,8 @@ create_yield_farm,base64(attr_json),batch_count
 | fund_dist_ratio | 农场主基金分配比例 |
 | capacity | 农场容量 |
 
-attr table中的属性先json拼装，然后base64编码，作为memo第二字段
+1. create_yield_farm为命令字
 
-batch_count 为一次性批量创建的农田数量
+2. attr table中的属性先json拼装，然后base64编码，作为memo第二字段
+
+3. batch_count 为一次性批量创建的农田数量
