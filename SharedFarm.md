@@ -30,9 +30,7 @@
 
 创建共享农场需要支付120YL费用，故采用transfer + 特定memo方式进行支付即创建
 
-transfer memo:
-
-create_yield_farm,base64(attr_json),batch_count
+transfer memo: "create_yield_farm,base64(attr_json),batch_count"
 
 * create_yield_farm为命令字
 * attr table中的属性先json拼装，然后base64编码，作为memo第二字段
@@ -43,7 +41,7 @@ create_yield_farm,base64(attr_json),batch_count
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | farmer | 农场主 | - |
-| string | farmid | 农田资产id | FamLand#xxx |
+| string | farmid | 农田资产id | YieldLand#xxx |
 | string | data | 编辑数据 | 农场信息打包base64数据, 与创建时候传递的数据模式相同 |
 
 ### 激活YieldFarm —— activatefarm
@@ -52,7 +50,20 @@ create_yield_farm,base64(attr_json),batch_count
 | name | farmer | 农场主 | - |
 | string | farmid | 农田资产id | FamLand#xxx |
 
-### 参与共享农场
+### 共享农场邀约 —— pubinvite
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | farmer | 农场主 | - |
+| string| farmid | 共享农场id | YieldFarm#xx |
+| uint64_t | ad_time | 广告有效期  | - |
+| asset | ad_fee | 广告费用 | YL  |
+
+### 参与共享农场 —— joinyield
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | user | 农场主 | - |
+| uint64_t | invate_id | 邀约id | - |
+
 
 ### 退出共享农场
 
@@ -61,7 +72,7 @@ create_yield_farm,base64(attr_json),batch_count
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | farmer | 农场主 | - |
-| string | farmid | 农田资产id | FamLand#xxx |
+| string | land_id | 农田资产id | FamLand#xxx |
 | string | contract | 租赁合同 | json参数 base64编码 |
 
 ### 参与租赁:  startlease
