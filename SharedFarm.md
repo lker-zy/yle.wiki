@@ -11,6 +11,19 @@
 | uint64_t | fund_dist_ratio | 农场主基金分配比例 |
 | uint64_t | capacity | 农场容量 |
 
+
+### attr lease: 农场租赁合约表
+| 值类型 | 属性名称 | 属性描述 |
+| --- | --- | --- |
+| name | farmer | 农场主账号 |
+| string | land_no | 原生农场id |
+| uint64_t | yield_no | 农场编号 |
+| uint64_t | lease_id | 租约id |
+| uint64_t | start_time | 租约开始时间 |
+| uint64_t | end_time   | 租约结束时间 |
+| bool | signed | 合约已签署 |
+| name | tenant | 承租人账号 |
+
 # Contract API
 ## 共享农场
 ### 创建共享农场
@@ -25,6 +38,20 @@ create_yield_farm,base64(attr_json),batch_count
 * 2. attr table中的属性先json拼装，然后base64编码，作为memo第二字段
 * 3. batch_count 为一次性批量创建的农田数量
 
+
+### 修改 / 编辑 共享农场(YieldFarm) —— modyieldfarm
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | farmer | 农场主 | - |
+| string | farmid | 农田资产id | FamLand#xxx |
+| string | data | 编辑数据 | 农场信息打包base64数据, 与创建时候传递的数据模式相同 |
+
+### 激活YieldFarm —— activatefarm
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | farmer | 农场主 | - |
+| string | farmid | 农田资产id | FamLand#xxx |
+
 ### 参与共享农场
 
 ### 退出共享农场
@@ -37,7 +64,7 @@ create_yield_farm,base64(attr_json),batch_count
 | string | farmid | 农田资产id | FamLand#xxx |
 | string | contract | 租赁合同 | json参数 base64编码 |
 
-### 发起租赁:  startlease
+### 参与租赁:  startlease
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | tenant | 佃农账号 | - |
