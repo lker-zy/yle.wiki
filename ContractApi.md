@@ -63,6 +63,7 @@ Account级别table: userasset
 | uint64_t | sow_start       | 当前耕种周期开始时间 |
 | double   | apy             | 当前年化收益率 |
 | double   | velocity        | 流速 |
+| double   | share_value     | 共享值 |
 | asset    | swap_amount     | 当前周期兑换交易额度， 动态增长 |
 | asset    | swap_amount_last | 当前结算周期（即上一个交易周期）的兑换交易额 |
 
