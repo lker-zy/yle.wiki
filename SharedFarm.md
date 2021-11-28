@@ -12,8 +12,10 @@
 | uint32_t | capacity | 农场容量 |
 | uint32_t | size | 当前农场数量 |
 | double| share_value | 共享值 |
-| double| apy | 流速 |
+| double   | apy             | 年化收益率 |
+| double   | velocity        | 流速 |
 | uint64_t | ec_value | 肥力值 |
+
 
 
 ### attr lease: 农场租赁合约表
