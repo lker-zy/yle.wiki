@@ -30,11 +30,10 @@
 
 创建共享农场需要支付120YL费用，故采用transfer + 特定memo方式进行支付即创建
 
-transfer memo: "create_yield_farm,base64(attr_json),batch_count"
+transfer memo: "create_yield_farm,base64(attr_json)"
 
 * create_yield_farm为命令字
 * attr table中的属性先json拼装，然后base64编码，作为memo第二字段
-* batch_count 为一次性批量创建的农田数量
 
 
 ### 修改 / 编辑 共享农场(YieldFarm) —— modyieldfarm
