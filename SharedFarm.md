@@ -7,9 +7,13 @@
 | string | name | 农场名称 |
 | string | desc | 农场介绍 |
 | uint64_t | yield_no | 农场编号 |
-| uint64_t | shard_vlaue_base | 最低准入共享值 |
-| uint64_t | fund_dist_ratio | 农场主基金分配比例 |
-| uint64_t | capacity | 农场容量 |
+| uint32_t | shard_vlaue_base | 最低准入共享值 |
+| uint32_t | fund_dist_ratio | 农场主基金分配比例 |
+| uint32_t | capacity | 农场容量 |
+| uint32_t | size | 当前农场数量 |
+| double| share_value | 共享值 |
+| double| apy | 流速 |
+| uint64_t | ec_value | 肥力值 |
 
 
 ### attr lease: 农场租赁合约表
