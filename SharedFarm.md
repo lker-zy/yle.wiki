@@ -48,7 +48,7 @@ transfer memo: "create_yield_farm,base64(attr_json),batch_count"
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | farmer | 农场主 | - |
-| string | farmid | 农田资产id | FamLand#xxx |
+| string | farmid | 共享农田id | YieldFarm#xxx |
 
 ### 共享农场邀约 —— pubinvite
 | 参数类型 | 参数名 | 参数描述 | 备注 |
