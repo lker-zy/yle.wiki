@@ -42,7 +42,7 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 * attr table中的属性先json拼装，然后base64编码，作为memo第二字段
 
 
-### 修改 / 编辑 共享农场(YieldFarm) —— modyieldfarm
+### 修改 / 编辑 共享农场(YieldFarm) —— editfarm
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | farmer | 农场主 | - |
