@@ -49,19 +49,27 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 | string | farmid | 农田资产id | YieldLand#xxx |
 | string | data | 编辑数据 | 农场信息打包base64数据, 与创建时候传递的数据模式相同 |
 
+### 批量创建农田 —— batchcreate
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | farmer | 农场主 | - |
+| int| batchcnt| 创建数量 | - |
+| string | farmid| 共享农场id |
+
 ### 激活YieldFarm —— activatefarm
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | farmer | 农场主 | - |
 | string | farmid | 共享农田id | YieldFarm#xxx |
 
-### 共享农场邀约 —— pubinvite
+### 共享农场邀约
 发布邀约通过transfer触发，通过memo命令字 yield_farm_invite 标识
 
 完整memo： yield_farm_invite,yield_no,ad_time
 
 | 参数名 | 参数描述 | 备注 |
-| --- | --- | ---
+| --- | --- | --- |
+| yield_farm_invite| 发布邀约的memo命令字 | yield_farm_invite |
 | yield_no | 共享农场id | YieldFarm#xx |
 | ad_time | 广告有效期  | - |
 
@@ -70,7 +78,7 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 | --- | --- | --- | ---
 | name | user | 农场主 | - |
 | string| farmid| 共享农场id | - |
-| string | land_id | 对应原始田id | - |
+| string | landid | 对应原始田id | - |
 
 
 ### 退出共享农场 - exityield
@@ -78,14 +86,22 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 | --- | --- | --- | ---
 | name | user | 农场主 | - |
 | string| farmid| 共享农场id | - |
-| string | land_id | 对应原始田id | - |
+| string | landid | 对应原始田id | - |
+
+
+### 农场主移除农田 - removeland
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | farmer| 原始田owner | - |
+| string| farmid| 共享农场id | - |
+| string | landid | 对应原始田id | - |
 
 ## 农田租赁
 ### 发起租赁: createlease
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | farmer | 农场主 | - |
-| string | land_id | 农田资产id | FamLand#xxx |
+| string | landid | 农田资产id | FamLand#xxx |
 | string | contract | 租赁合同 | json参数 base64编码 |
 
 ### 参与租赁:  startlease
