@@ -56,21 +56,29 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 | string | farmid | 共享农田id | YieldFarm#xxx |
 
 ### 共享农场邀约 —— pubinvite
-| 参数类型 | 参数名 | 参数描述 | 备注 |
-| --- | --- | --- | ---
-| name | farmer | 农场主 | - |
-| string| farmid | 共享农场id | YieldFarm#xx |
-| uint64_t | ad_time | 广告有效期  | - |
-| asset | ad_fee | 广告费用 | YL  |
+发布邀约通过transfer触发，通过memo命令字 yield_farm_invite 标识
 
-### 参与共享农场 —— joinyield
+完整memo： yield_farm_invite,yield_no,ad_time
+
+| 参数名 | 参数描述 | 备注 |
+| --- | --- | ---
+| yield_no | 共享农场id | YieldFarm#xx |
+| ad_time | 广告有效期  | - |
+
+### 参与共享农场(通过公开邀约) —— joinyield
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | name | user | 农场主 | - |
-| uint64_t | invate_id | 邀约id | - |
+| string| farmid| 共享农场id | - |
+| string | land_id | 对应原始田id | - |
 
 
-### 退出共享农场
+### 退出共享农场 - exityield
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | user | 农场主 | - |
+| string| farmid| 共享农场id | - |
+| string | land_id | 对应原始田id | - |
 
 ## 农田租赁
 ### 发起租赁: createlease
