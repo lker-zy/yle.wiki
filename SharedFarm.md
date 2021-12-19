@@ -1,5 +1,10 @@
 # Tables
 
+### yieldstat table: 共享农场全局数据表
+| 值类型 | 属性名称 | 属性描述 |
+| --- | --- | --- |
+| uint64_t | scale | 当前规模（农场数量） |
+
 ### yieldlands table: 共享农场属性表，表名： yieldlands
 | 值类型 | 属性名称 | 属性描述 |
 | --- | --- | --- |
