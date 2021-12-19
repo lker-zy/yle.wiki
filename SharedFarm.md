@@ -1,6 +1,6 @@
 # Tables
 
-### attr table: 共享农场属性表
+### yieldlands table: 共享农场属性表，表名： yieldlands
 | 值类型 | 属性名称 | 属性描述 |
 | --- | --- | --- |
 | string | logo | logo URL |
@@ -18,7 +18,7 @@
 
 
 
-### attr lease: 农场租赁合约表
+### lease table: 农场租赁合约表
 | 值类型 | 属性名称 | 属性描述 |
 | --- | --- | --- |
 | name | farmer | 农场主账号 |
