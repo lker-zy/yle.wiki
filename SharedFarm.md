@@ -78,6 +78,16 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 | yield_no | 共享农场id | YieldFarm#xx |
 | ad_time | 广告有效期  | - |
 
+### 参与共享农场(通过私人邀约) —— transfer接口
+参与私人邀约通过transfer触发，通过memo命令字 yield_farm_private_invite_join标识
+
+完整memo： yield_farm_private_invite_join,yield_no,private_ad
+| 参数类型 | 参数名 | 参数描述 | 备注 |
+| --- | --- | --- | ---
+| name | user | 农场主 | - |
+| uint64_t | yield_no | 共享农场id | - |
+| string | private_ad | 对应农场private_ad字段 | - |
+
 ### 参与共享农场(通过公开邀约) —— joinyield
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
