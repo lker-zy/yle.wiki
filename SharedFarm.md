@@ -14,6 +14,7 @@
 | uint64_t | yield_no | 农场编号 |
 | uint32_t | shard_vlaue_base | 最低准入共享值 |
 | uint32_t | fund_dist_ratio | 农场主基金分配比例 |
+| asset | fund_balance | 农场主基金余额 |
 | uint32_t | capacity | 农场容量 |
 | uint32_t | size | 当前农场数量 |
 | double| share_value | 共享值 |
