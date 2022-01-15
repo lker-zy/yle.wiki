@@ -108,9 +108,9 @@ transfer memo: "create_yield_farm,base64(attr_json)"
 
 
 ### 退出共享农场 - 付费版 - transfer接口
-memo命令字 yield_farm_exit_yield_farm标识
+memo命令字 yield_farm_exit标识
 
-完整memo： yield_farm_exit_yield_farm,yield_no,land_id
+完整memo： yield_farm_exit,yield_no,land_id
 | 参数类型 | 参数名 | 参数描述 | 备注 |
 | --- | --- | --- | ---
 | uint64_t | yield_no | 共享农场id | - |
